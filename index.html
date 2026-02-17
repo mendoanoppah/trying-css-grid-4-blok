@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS - Grid</title>
+  </head>
+  <body>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+
+      :root {
+        --font-poppins: "Poppins";
+      }
+
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+        padding: 0;
+        font-family: var(--font-poppins);
+      }
+
+      .grid-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+        font-size: 0.9rem;
+        gap: 10px;
+        margin: 12px;
+        height: 350px;
+        width: 350px;
+        position: absolute;
+        /* top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%); */
+      }
+
+      .grid-item {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: rgba(63, 124, 209, 0.5);
+      }
+    </style>
+    <div class="grid-container">
+      <div class="grid-item">grid - 1</div>
+      <div class="grid-item">grid - 2</div>
+      <div class="grid-item">grid - 3</div>
+      <div class="grid-item">grid - 4</div>
+    </div>
+  </body>
+</html>
